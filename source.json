@@ -1,6 +1,16 @@
 {
   "owner": "losisin",
   "repo": "helm-docs-github-action",
-  "version": "",
-  "url": "https://github.com/losisin/helm-docs-github-action"
+  "version": "v2.1.0",
+  "commit_sha": "7a7a0734760b2e7f07d7d9670c5400c4b260291a",
+  "url": "https://github.com/losisin/helm-docs-github-action",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/losisin/helm-docs-github-action/v2.1.0/sha256-3e3b4f7e2aefa5d4ae4cdc4d30fc281bac8e4ab50ff39a3c2a5da6838174ab8c.tar.gz",
+    "sha256": "3e3b4f7e2aefa5d4ae4cdc4d30fc281bac8e4ab50ff39a3c2a5da6838174ab8c",
+    "size_bytes": 883499
+  }
 }
